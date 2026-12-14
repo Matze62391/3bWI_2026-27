@@ -41,22 +41,7 @@ export class Klasse {
             console.log("Schüler ist nicht in der Klasse " + this._name + ".");
         }
     }
-
-    klassenschnitt(): number {
-        if (this._schuelerliste.length === 0) {
-            return 0;
-        }
-        const summe = this._schuelerliste.reduce((sum, schueler) => sum + schueler.durchschnitt(), 0);
-        return +(summe / this._schuelerliste.length).toFixed(2);
-    }
-
-    besterSchueler(): Schueler | undefined {
-        if (this._schuelerliste.length === 0) {
-            return undefined;
-        }
-        return this._schuelerliste.reduce((bester, s) => s.durchschnitt() < bester.durchschnitt() ? s : bester);
-    }
-
+    
     printdata() {
         console.log(`\nKlasse: ${this._name} (${this._schuelerliste.length}/${this._maxSchueler} Schüler)`);
         console.log(`Klassenvorstand: ${this._klassenvorstand.vorname} ${this._klassenvorstand.nachname}`);
