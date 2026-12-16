@@ -26,6 +26,5 @@ export class Schule {
         console.log(`Lehrer (${this._lehrerliste.length}):`);
         this._lehrerliste.forEach(lehrer => lehrer.printdata());
         this._klassenliste.forEach(klasse => klasse.printdata());
-        console.log(`\nSchüler gesamt: ${this.anzahlSchueler()}`);
     }
 }
