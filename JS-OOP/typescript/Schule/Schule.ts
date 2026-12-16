@@ -1,4 +1,5 @@
 import { Lehrer } from "./Lehrer/Lehrer.ts";
+import { Schueler } from "./Schueler/schueler.ts";
 import { Klasse } from "./Klasse/klasse.ts";
 
 export class Schule {
@@ -18,14 +19,6 @@ export class Schule {
 
     addKlasse(klasse: Klasse) {
         this._klassenliste.push(klasse);
-    }
-
-    anzahlSchueler(): number {
-        return this._klassenliste.reduce((summe, klasse) => summe + klasse.schuelerliste.length, 0);
-    }
-
-    lehrerFuerFach(fach: string): Lehrer[] {
-        return this._lehrerliste.filter(lehrer => lehrer.unterrichtet(fach));
     }
 
     printdata() {
